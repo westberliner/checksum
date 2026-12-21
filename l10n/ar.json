@@ -1,5 +1,8 @@
 { "translations": {
     "The algorithm type \"%s\" is not a valid or supported algorithm type." : "نوع الخوارزمية \"%s\" غير صحيح أو غير مدعوم.",
+    "Start byte must be 0 or greater." : "يجب أن يكون بايت البداية 0 أو أكبر.",
+    "End byte must be 0 or greater." : "يجب أن يكون بايت النهاية 0 أو أكبر.",
+    "Start byte must be less than end byte." : "يجب أن يكون بايت البداية أصغر من بايت النهاية.",
     "File not found." : "الملف غير موجود",
     "Checksum" : "المجموع الاختباري Checksum",
     "Creating a hash checksum of a file." : "توليد مجموع اختباري لمستخلص hash checksum ملف.",
@@ -12,6 +15,8 @@
     "Advanced: Byte Range" : "متقدم: نطاق البايتات",
     "Hide Byte Range" : "إخفاء نطاق البايتات",
     "Choose Algorithm" : "إختر خوارزميةً",
+    "Start byte must be a valid number." : "يجب أن يكون بايت البداية رقمًا صالحًا.",
+    "End byte must be a valid number." : "يجب أن يكون بايت النهاية رقمًا صالحًا.",
     "Error calculating checksum." : "خطأ في حساب المجموع الاختباري."
 },"pluralForm" :"nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;"
 }
