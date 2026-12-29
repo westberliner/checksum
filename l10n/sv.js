@@ -2,9 +2,9 @@ OC.L10N.register(
     "checksum",
     {
     "The algorithm type \"%s\" is not a valid or supported algorithm type." : "Algoritmtypen ”%s” är ogiltig eller stöds inte.",
-    "Start byte must be 0 or greater." : "Startposition måste vara 0 eller större.",
-    "End byte must be 0 or greater." : "Slutpositionen måste vara 0 eller större.",
-    "Start byte must be less than end byte." : "Startposition måste vara mindre än slutposition.",
+    "Start byte must be 0 or greater." : "Startpositionen i byte måste vara 0 eller större.",
+    "End byte must be 0 or greater." : "Slutpositionen i byte måste vara 0 eller större.",
+    "Start byte must be less than end byte." : "Startpositionen i byte måste vara mindre än slutpositionen.",
     "File not found." : "Filen hittades inte.",
     "Checksum" : "Kontrollsumma",
     "Creating a hash checksum of a file." : "Skapar en kontrollsumma för en fil.",
@@ -17,8 +17,8 @@ OC.L10N.register(
     "Advanced: Byte Range" : "Avancerat: byteintervall",
     "Hide Byte Range" : "Dölj byteintervall",
     "Choose Algorithm" : "Välj algoritm",
-    "Start byte must be a valid number." : "Startposition måste vara ett giltigt tal.",
-    "End byte must be a valid number." : "Slutposition måste vara ett giltigt tal.",
+    "Start byte must be a valid number." : "Startpositionen i byte måste vara ett giltigt tal.",
+    "End byte must be a valid number." : "Slutpositionen i byte måste vara ett giltigt tal.",
     "Error calculating checksum." : "Fel vid beräkning av kontrollsumma."
 },
 "nplurals=2; plural=(n != 1);");
